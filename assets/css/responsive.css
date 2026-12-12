@@ -1,0 +1,213 @@
+/* ==========================================================================
+   Aarogya Medicos by Zamify — Responsive Breakpoints
+   Tested across 320px, 375px, 390px, 414px, 768px, 1024px, 1440px
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  .primary-nav {
+    display: none;
+  }
+
+  .header-cta .btn {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .highlights-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .inventory-controls__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .inventory-controls__grid .control-group--search {
+    grid-column: 1 / -1;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .hero__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__highlights {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+
+  .pharmacist-card {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .pharmacist-photo-wrap {
+    max-width: 280px;
+    margin-inline: auto;
+  }
+
+  .about-grid,
+  .contact-grid,
+  .qr-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .qr-display-box {
+    margin-inline: auto;
+  }
+
+  .transparency-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .demo-notice-bar {
+    font-size: 0.78rem;
+    padding-block: 0.4rem;
+  }
+
+  .demo-notice-bar__main {
+    flex-basis: 100%;
+    gap: 0.28rem 0.5rem;
+  }
+
+  /* Prevent mobile floating bar from overlapping footer or back-to-top */
+  body.has-mobile-bar {
+    padding-bottom: 72px;
+  }
+
+  .mobile-action-bar {
+    display: block;
+  }
+
+  .back-to-top {
+    bottom: 5.25rem;
+    right: 0.9rem;
+  }
+
+  .top-bar__hours {
+    display: none;
+  }
+
+  .brand-logo__desktop {
+    display: none;
+  }
+
+  .brand-logo__mobile {
+    display: block;
+  }
+
+  .site-header__inner {
+    min-height: 62px;
+  }
+
+  .inventory-meta-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .inventory-controls__grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Switch desktop table to crisp mobile list rows without horizontal cramming */
+  .inventory-table-wrap--responsive {
+    display: none;
+  }
+
+  .inventory-mobile-list {
+    display: block;
+  }
+
+  .licence-overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .licence-field {
+    border-right: none;
+    padding: 0.85rem 1rem;
+  }
+
+  .licence-panel__header,
+  .licence-records-grid,
+  .licence-doc-box {
+    padding: 1rem;
+  }
+
+  .pharmacist-meta-grid,
+  .about-points,
+  .transparency-grid,
+  .categories-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__floating-card {
+    position: static;
+    margin-top: 0.85rem;
+    width: 100%;
+  }
+
+  .inventory-footer-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pagination {
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 479px) {
+  .container {
+    padding-inline: 1rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .highlights-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.7rem;
+  }
+
+  .highlight-card {
+    padding: 0.95rem;
+  }
+
+  .highlight-card__title {
+    font-size: 0.92rem;
+  }
+
+  .highlight-card__desc {
+    font-size: 0.81rem;
+  }
+
+  .qr-actions {
+    flex-direction: column;
+  }
+
+  .qr-actions .btn {
+    width: 100%;
+  }
+
+  .top-bar__demo-note {
+    display: none;
+  }
+}

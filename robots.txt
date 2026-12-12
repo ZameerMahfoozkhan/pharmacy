@@ -1,0 +1,3 @@
+# Demonstration mode enabled — set demoMode=false and seo.enableIndexing=true for production.
+User-agent: *
+Disallow: /

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 44" width="190" height="44" role="img" aria-label="Aarogya Medicos compact logo">
+  <defs>
+    <linearGradient id="amMobGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#087F70"/>
+      <stop offset="100%" stop-color="#125344"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="40" height="40" rx="10" fill="url(#amMobGrad)"/>
+  <path d="M22 10C19.239 10 17 12.239 17 15V29C17 31.761 19.239 34 22 34C24.761 34 27 31.761 27 29V15C27 12.239 24.761 10 22 10Z" fill="#FFFFFF"/>
+  <path d="M17 22H27V29C27 31.761 24.761 34 22 34C19.239 34 17 31.761 17 29V22Z" fill="#BFE8DF"/>
+  <path d="M12 22C12 18.41 14.91 15.5 18.5 15.5H25.5C29.09 15.5 32 18.41 32 22C32 22 29.1 23.5 25.5 23.5H18.5C14.9 23.5 12 22 12 22Z" fill="#FFFFFF" fill-opacity="0.92"/>
+  <circle cx="22" cy="18.7" r="2" fill="#087F70"/>
+  <text x="51" y="22" font-family="'Plus Jakarta Sans', 'Manrope', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.02em" fill="#152D38">Aarogya</text>
+  <text x="51" y="36" font-family="'Plus Jakarta Sans', 'Manrope', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#087F70">Medicos</text>
+</svg>

@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aarogya Medicos – Demonstration Pharmacy Website by Zamify</title>
+  <meta name="description" content="Demonstration pharmacy website for Aarogya Medicos in Ayodhya, Uttar Pradesh.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://zamify.online/demo/aarogya-medicos/">
+
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aarogya Medicos – Demonstration Pharmacy Website by Zamify">
+  <meta property="og:description" content="Demonstration pharmacy website for Aarogya Medicos in Ayodhya, Uttar Pradesh.">
+  <meta property="og:image" content="assets/images/og-share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aarogya Medicos – Demonstration Pharmacy Website by Zamify">
+  <meta name="twitter:description" content="Demonstration pharmacy website for Aarogya Medicos in Ayodhya, Uttar Pradesh.">
+  <meta name="twitter:image" content="assets/images/og-share.png">
+
+  <!-- Brand Icons -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#087F70">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/print.css" media="print">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Configurable Demonstration Notice (automatically hidden when demoMode = false) -->
+  <div id="demo-notice-bar" class="demo-notice-bar" role="region" aria-label="Demonstration website notice">
+    <div class="container demo-notice-bar__inner">
+      <div class="demo-notice-bar__main">
+        <span class="demo-notice-bar__badge" data-i18n="demoBanner.badge">Demonstration Site</span>
+        <span data-i18n="demoBanner.text">Fictional demonstration pharmacy developed by Zamify. Licence numbers, pharmacist details, address, and sample inventory are illustrative placeholders.</span>
+      </div>
+      <a class="demo-notice-bar__link" href="https://zamify.online" target="_blank" rel="noopener noreferrer" data-dev-link data-i18n="demoBanner.linkText">Built by Zamify</a>
+    </div>
+  </div>
+
+  <!-- 1. Top Information Bar -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <div class="top-bar__items">
+        <span class="top-bar__item">
+          <span data-lucide="map-pin"></span>
+          <span id="topbar-location">Ayodhya, Uttar Pradesh</span>
+        </span>
+        <span class="top-bar__item top-bar__hours">
+          <span data-lucide="clock"></span>
+          <span id="topbar-hours">9:00 AM – 10:00 PM (Sample Timings)</span>
+        </span>
+        <span id="topbar-phone-wrap" class="top-bar__item is-hidden">
+          <span data-lucide="phone"></span>
+          <a id="topbar-phone-link" class="top-bar__link" href="#"></a>
+        </span>
+        <span id="topbar-demo-note" class="top-bar__item top-bar__demo-note">
+          <span data-lucide="info"></span>
+          <span data-i18n="topbar.demoPhoneNote">Demo Mode</span>
+        </span>
+      </div>
+      <div class="top-bar__actions">
+        <button type="button" class="lang-switcher" data-lang-toggle aria-label="Switch language to Hindi">
+          <span data-lucide="languages"></span>
+          <span data-lang-label>हिंदी</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Navigation Header -->
+  <header id="site-header" class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-logo" href="#home" aria-label="Aarogya Medicos Home">
+        <img class="brand-logo__desktop" src="assets/images/logo.svg" alt="Aarogya Medicos logo" width="220" height="44" data-brand-logo-desktop>
+        <img class="brand-logo__mobile" src="assets/images/logo-mobile.svg" alt="Aarogya Medicos logo" width="164" height="38" data-brand-logo-mobile>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a class="primary-nav__link is-active" href="#home" data-section-id="home" data-i18n="nav.home">Home</a>
+        <a class="primary-nav__link" href="#medicine-availability" data-section-id="medicine-availability" data-i18n="nav.medicines">Medicine Availability</a>
+        <a class="primary-nav__link" href="#drug-licence" data-section-id="drug-licence" data-i18n="nav.licence">Drug Licence</a>
+        <a class="primary-nav__link" href="#registered-pharmacist" data-section-id="registered-pharmacist" data-i18n="nav.pharmacist">Our Pharmacist</a>
+        <a class="primary-nav__link" href="#about-us" data-section-id="about-us" data-i18n="nav.about">About Us</a>
+        <a class="primary-nav__link" href="#contact" data-section-id="contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-cta">
+        <a id="header-contact-btn" class="btn btn--primary btn--sm is-hidden" href="#">
+          <span data-lucide="phone"></span>
+          <span data-i18n="nav.contactBtn">Contact Pharmacy</span>
+        </a>
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" data-i18n-aria="nav.menuOpen" aria-label="Open navigation menu">
+          <span data-lucide="menu"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Down Drawer -->
+    <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a class="mobile-nav-link" href="#medicine-availability" data-i18n="nav.medicines">Medicine Availability</a></li>
+          <li><a class="mobile-nav-link" href="#drug-licence" data-i18n="nav.licence">Drug Licence</a></li>
+          <li><a class="mobile-nav-link" href="#registered-pharmacist" data-i18n="nav.pharmacist">Our Pharmacist</a></li>
+          <li><a class="mobile-nav-link" href="#about-us" data-i18n="nav.about">About Us</a></li>
+          <li><a class="mobile-nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div id="mobile-nav-cta-wrap" class="mobile-nav-cta is-hidden">
+          <a id="mobile-nav-cta-btn" class="btn btn--primary" style="width:100%;" href="#">
+            <span data-lucide="phone"></span>
+            <span data-i18n="nav.contactBtn">Contact Pharmacy</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 3. Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__eyebrow" data-i18n="hero.eyebrow">YOUR NEIGHBOURHOOD PHARMACY</span>
+          <h1 class="hero__title" data-i18n="hero.heading">Healthcare You Can Trust, Care You Can Rely On.</h1>
+          <p id="hero-description" class="hero__description" data-i18n="hero.description">
+            Aarogya Medicos is committed to providing quality medicines, professional pharmacy services and transparent access to essential pharmacy information for our community.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#medicine-availability">
+              <span data-lucide="search"></span>
+              <span data-i18n="hero.ctaPrimary">Check Medicine Availability</span>
+            </a>
+            <a class="btn btn--secondary" href="#drug-licence">
+              <span data-lucide="file-text"></span>
+              <span data-i18n="hero.ctaSecondary">View Pharmacy Licence</span>
+            </a>
+          </div>
+          <ul class="hero__highlights">
+            <li class="hero__highlight-item">
+              <span data-lucide="user-check"></span>
+              <span data-i18n="hero.highlight1">Registered Pharmacist Information</span>
+            </li>
+            <li class="hero__highlight-item">
+              <span data-lucide="file-text"></span>
+              <span data-i18n="hero.highlight2">Public Drug Licence Details</span>
+            </li>
+            <li class="hero__highlight-item">
+              <span data-lucide="tablets"></span>
+              <span data-i18n="hero.highlight3">Medicine Availability Information</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__image-frame">
+            <picture>
+              <source type="image/avif" srcset="assets/images/hero-pharmacy-sm.avif 640w, assets/images/hero-pharmacy.avif 1200w" sizes="(max-width: 767px) 100vw, 520px">
+              <source type="image/webp" srcset="assets/images/hero-pharmacy-sm.webp 640w, assets/images/hero-pharmacy.webp 1200w" sizes="(max-width: 767px) 100vw, 520px">
+              <img id="hero-pharmacy-img" src="assets/images/hero-pharmacy.jpg" alt="Interior of a clean, well-organized Indian neighbourhood medical store with neatly arranged medicine shelves" width="1200" height="900" fetchpriority="high">
+            </picture>
+          </div>
+          <div class="hero__floating-card">
+            <div class="hero__floating-icon">
+              <span data-lucide="globe"></span>
+            </div>
+            <div>
+              <span class="hero__floating-title" data-i18n="hero.floatingTitle">Pharmacy Information</span>
+              <span class="hero__floating-subtitle" data-i18n="hero.floatingSubtitle">Accessible Online</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Pharmacy Information Highlights -->
+    <section class="highlights-strip" aria-label="Pharmacy information highlights">
+      <div class="container">
+        <div class="highlights-grid">
+          <a class="highlight-card" href="#drug-licence">
+            <div class="highlight-card__icon"><span data-lucide="file-text"></span></div>
+            <h2 class="highlight-card__title" data-i18n="highlights.licenceTitle">Drug Licence Information</h2>
+            <p class="highlight-card__desc" data-i18n="highlights.licenceDesc">View retail drug licence particulars and licensed premises details publicly.</p>
+          </a>
+          <a class="highlight-card" href="#registered-pharmacist">
+            <div class="highlight-card__icon"><span data-lucide="user-check"></span></div>
+            <h2 class="highlight-card__title" data-i18n="highlights.pharmacistTitle">Registered Pharmacist</h2>
+            <p class="highlight-card__desc" data-i18n="highlights.pharmacistDesc">Know the qualified pharmacist supervising responsible medicine dispensing.</p>
+          </a>
+          <a class="highlight-card" href="#medicine-availability">
+            <div class="highlight-card__icon"><span data-lucide="pill"></span></div>
+            <h2 class="highlight-card__title" data-i18n="highlights.inventoryTitle">Medicine Availability</h2>
+            <p class="highlight-card__desc" data-i18n="highlights.inventoryDesc">Search our published medicine directory before visiting the store.</p>
+          </a>
+          <a class="highlight-card" href="#contact">
+            <div class="highlight-card__icon"><span data-lucide="headphones"></span></div>
+            <h2 class="highlight-card__title" data-i18n="highlights.assistanceTitle">Customer Assistance</h2>
+            <p class="highlight-card__desc" data-i18n="highlights.assistanceDesc">Check store hours, directions, and enquiry options at your convenience.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Medicine Availability Section -->
+    <section id="medicine-availability" class="section" data-reveal>
+      <div class="container" id="inventory-root">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="inventory.sectionEyebrow">PUBLISHED STOCK DIRECTORY</span>
+          <h2 class="section-title" data-i18n="inventory.heading">Check Medicine Availability</h2>
+          <p class="section-subtitle" data-i18n="inventory.subheading">Explore our published medicine inventory. Please contact the pharmacy directly to confirm current availability.</p>
+        </div>
+
+        <!-- Inventory Information Bar -->
+        <div class="inventory-meta-bar">
+          <div class="meta-stat">
+            <span class="meta-stat__label" data-i18n="inventory.statTotal">Total Listed Medicines</span>
+            <span id="stat-total-medicines" class="meta-stat__value">—</span>
+          </div>
+          <div class="meta-stat">
+            <span class="meta-stat__label" data-i18n="inventory.statAvailable">Available Medicines</span>
+            <span id="stat-available-medicines" class="meta-stat__value meta-stat__value--accent">—</span>
+          </div>
+          <div class="meta-stat">
+            <span class="meta-stat__label" data-i18n="inventory.statUpdated">Last Confirmed Stock Update</span>
+            <span id="stat-last-updated" class="meta-stat__value">—</span>
+          </div>
+          <div class="meta-stat">
+            <span class="meta-stat__label" data-i18n="inventory.statStatus">Inventory Status</span>
+            <span id="stat-inventory-status" class="meta-stat__value">—</span>
+          </div>
+        </div>
+
+        <!-- Contextual Alerts (Demo / Outdated >7 Days / Sheets Fallback) -->
+        <div id="inventory-alerts" class="inventory-alerts" aria-live="polite"></div>
+
+        <!-- Search & Filter Toolbar -->
+        <div class="inventory-controls">
+          <div class="inventory-controls__grid">
+            <div class="control-group control-group--search">
+              <label class="control-group__label" for="inv-search" data-i18n="inventory.searchLabel">Search medicine or generic name</label>
+              <div class="search-input-wrap">
+                <span data-lucide="search"></span>
+                <input type="search" id="inv-search" class="control-input" data-i18n-placeholder="inventory.searchPlaceholder" placeholder="Search by medicine or generic name (e.g. Paracetamol, Dolo, Metformin)..." autocomplete="off">
+              </div>
+            </div>
+            <div class="control-group">
+              <label class="control-group__label" for="inv-category" data-i18n="inventory.categoryLabel">Filter by category</label>
+              <select id="inv-category" class="control-select">
+                <option value="all" data-i18n="inventory.allCategories">All Categories</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label class="control-group__label" for="inv-availability" data-i18n="inventory.availabilityLabel">Filter by availability</label>
+              <select id="inv-availability" class="control-select">
+                <option value="all" data-i18n="inventory.allStatuses">All Availability</option>
+                <option value="Available" data-i18n="inventory.statusAvailable">Available</option>
+                <option value="Limited Stock" data-i18n="inventory.statusLimited">Limited Stock</option>
+                <option value="Out of Stock" data-i18n="inventory.statusOut">Out of Stock</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label class="control-group__label" for="inv-sort" data-i18n="inventory.sortLabel">Sort order</label>
+              <select id="inv-sort" class="control-select">
+                <option value="default" data-i18n="inventory.sortDefault">Default Order</option>
+                <option value="az" data-i18n="inventory.sortAZ">Name (A – Z)</option>
+                <option value="za" data-i18n="inventory.sortZA">Name (Z – A)</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <button type="button" class="btn btn--secondary" data-inv-clear>
+                <span data-lucide="rotate-ccw"></span>
+                <span data-i18n="inventory.clearFilters">Clear Filters</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="inventory-subbar">
+          <div class="rx-filter-tabs" role="group" aria-label="Filter by prescription requirement">
+            <button type="button" class="filter-pill is-active" data-rx-tab="all" aria-pressed="true" data-i18n="inventory.rxOnlyAll">All Medicines</button>
+            <button type="button" class="filter-pill" data-rx-tab="rx" aria-pressed="false" data-i18n="inventory.rxOnlyYes">Prescription (Rx) Listed</button>
+            <button type="button" class="filter-pill" data-rx-tab="otc" aria-pressed="false" data-i18n="inventory.rxOnlyNo">General / OTC Listed</button>
+          </div>
+          <span id="inv-results-count" aria-live="polite">Loading inventory...</span>
+        </div>
+
+        <!-- Desktop Table -->
+        <div id="inventory-table-wrap" class="inventory-table-wrap inventory-table-wrap--responsive">
+          <table class="inventory-table">
+            <caption class="sr-only">Published medicine availability directory</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="inventory.colSr">Sr. No.</th>
+                <th scope="col" data-i18n="inventory.colMedicine">Medicine Name</th>
+                <th scope="col" data-i18n="inventory.colGeneric">Generic Name</th>
+                <th scope="col" data-i18n="inventory.colStrength">Strength</th>
+                <th scope="col" data-i18n="inventory.colCategory">Category</th>
+                <th scope="col" data-hospital-col class="is-hidden" data-i18n="inventory.colManufacturer">Manufacturer</th>
+                <th scope="col" data-hospital-col class="is-hidden" data-i18n="inventory.colPackSize">Pack Size</th>
+                <th scope="col" data-hospital-col class="is-hidden" data-i18n="inventory.colPtr">PTR (₹)</th>
+                <th scope="col" data-hospital-col class="is-hidden" data-i18n="inventory.colPtc">PTC (₹)</th>
+                <th scope="col" data-i18n="inventory.colAvailability">Availability</th>
+              </tr>
+            </thead>
+            <tbody id="inventory-table-body"></tbody>
+          </table>
+        </div>
+
+        <!-- Mobile Compact List Rows -->
+        <div id="inventory-mobile-list" class="inventory-mobile-list" aria-live="polite"></div>
+
+        <!-- No-Results State -->
+        <div id="inventory-empty" class="inventory-empty is-hidden">
+          <span data-lucide="search" width="34" height="34"></span>
+          <h3 data-i18n="inventory.noResultsTitle">No matching medicines found</h3>
+          <p data-i18n="inventory.noResultsDesc">Try adjusting your search keywords or clearing active filters. You may also contact the pharmacy counter directly to enquire.</p>
+          <button type="button" class="btn btn--outline-dark btn--sm" data-inv-clear data-i18n="inventory.clearFilters">Clear Filters</button>
+        </div>
+
+        <!-- Pagination + View Complete Inventory -->
+        <div class="inventory-footer-bar">
+          <div id="inventory-pagination" class="pagination">
+            <button type="button" id="inv-prev-page" class="btn btn--secondary btn--sm">
+              <span data-lucide="chevron-left"></span>
+              <span data-i18n="inventory.prevPage">Previous</span>
+            </button>
+            <span id="inv-page-info" class="pagination__info">Page 1</span>
+            <button type="button" id="inv-next-page" class="btn btn--secondary btn--sm">
+              <span data-i18n="inventory.nextPage">Next</span>
+              <span data-lucide="chevron-right"></span>
+            </button>
+          </div>
+
+          <a class="btn btn--primary" href="medicines.html">
+            <span data-lucide="tablets"></span>
+            <span data-i18n="inventory.viewCompleteBtn">View Complete Medicine List</span>
+          </a>
+        </div>
+
+        <p class="inventory-disclaimer">
+          <span data-lucide="info"></span>
+          <span data-i18n="inventory.disclaimer">Medicine availability is subject to change. Please contact the pharmacy to confirm current stock before visiting.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. Drug Licence Information Section -->
+    <section id="drug-licence" class="section section--alt" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="licence.eyebrow">PUBLIC REGULATORY DISCLOSURE</span>
+          <h2 class="section-title" data-i18n="licence.heading">Drug Licence &amp; Pharmacy Information</h2>
+          <p class="section-subtitle" data-i18n="licence.subheading">We believe in transparency and providing easy access to essential pharmacy information.</p>
+        </div>
+
+        <div class="licence-panel">
+          <div class="licence-panel__header">
+            <h3 class="licence-panel__title">
+              <span data-lucide="file-text"></span>
+              <span data-i18n="licence.panelTitle">Retail Pharmacy Licence Particulars</span>
+            </h3>
+            <span id="licence-sample-badge" class="sample-pill">
+              <span data-lucide="info" width="14" height="14"></span>
+              <span data-i18n="licence.sampleBadge">Illustrative Sample Data</span>
+            </span>
+          </div>
+          <div id="licence-panel-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Registered Pharmacist Section -->
+    <section id="registered-pharmacist" class="section" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="pharmacist.eyebrow">QUALIFIED OVERSIGHT</span>
+          <h2 class="section-title" data-i18n="pharmacist.heading">Meet Our Registered Pharmacist</h2>
+          <p class="section-subtitle" data-i18n="pharmacist.subheading">Trained pharmacy supervision supporting safe medicine dispensing and patient awareness.</p>
+        </div>
+        <div id="pharmacist-list" class="pharmacist-list"></div>
+      </div>
+    </section>
+
+    <!-- 8. About the Pharmacy Section -->
+    <section id="about-us" class="section section--alt" data-reveal>
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image-frame">
+            <picture>
+              <source type="image/avif" srcset="assets/images/about-pharmacy-sm.avif 640w, assets/images/about-pharmacy.avif 1080w" sizes="(max-width: 900px) 100vw, 520px">
+              <source type="image/webp" srcset="assets/images/about-pharmacy-sm.webp 640w, assets/images/about-pharmacy.webp 1080w" sizes="(max-width: 900px) 100vw, 520px">
+              <img id="about-pharmacy-img" src="assets/images/about-pharmacy.jpg" alt="Organized retail pharmacy consultation counter and healthcare product display" width="1080" height="810" loading="lazy">
+            </picture>
+          </div>
+          <div class="about-copy">
+            <span class="section-eyebrow" data-i18n="about.eyebrow">ABOUT THE PHARMACY</span>
+            <h2 class="section-title" data-i18n="about.heading">About Aarogya Medicos</h2>
+            <p class="section-subtitle" style="margin-bottom:1.15rem;" data-i18n="about.subheading">Committed to community healthcare reliability and transparent pharmacy information.</p>
+            <div id="about-paragraphs"></div>
+            <p id="about-optional-history" class="is-hidden"></p>
+
+            <div class="about-points">
+              <div class="about-point">
+                <h3><span data-lucide="shield-check"></span><span data-i18n="about.point1Title">Quality &amp; Proper Storage</span></h3>
+                <p data-i18n="about.point1Desc">Focus on authentic medicines sourced through authorised distribution channels with appropriate storage care.</p>
+              </div>
+              <div class="about-point">
+                <h3><span data-lucide="globe"></span><span data-i18n="about.point2Title">Easy Information Access</span></h3>
+                <p data-i18n="about.point2Desc">Clear online visibility into published medicine stock, pharmacy timings, and public licence particulars.</p>
+              </div>
+              <div class="about-point">
+                <h3><span data-lucide="headphones"></span><span data-i18n="about.point3Title">Helpful Counter Enquiries</span></h3>
+                <p data-i18n="about.point3Desc">Approachable neighbourhood counter support to confirm availability before you make a trip.</p>
+              </div>
+              <div class="about-point">
+                <h3><span data-lucide="user-check"></span><span data-i18n="about.point4Title">Pharmacist Guidance</span></h3>
+                <p data-i18n="about.point4Desc">Dispensing supervised by a registered pharmacist with clear prescription and safety awareness.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Products & Healthcare Categories -->
+    <section id="categories" class="section" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="categories.eyebrow">ESSENTIAL CARE RANGE</span>
+          <h2 class="section-title" data-i18n="categories.heading">Products &amp; Healthcare Categories</h2>
+          <p class="section-subtitle" data-i18n="categories.subheading">Browse the common medicine and healthcare product categories carried by a neighbourhood pharmacy. Prescription medicines require a valid doctor's prescription.</p>
+        </div>
+        <div id="categories-grid" class="categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- 10. Customer Information & Transparency -->
+    <section id="transparency" class="section section--mint" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="transparency.eyebrow">TRANSPARENCY &amp; PUBLIC ACCESS</span>
+          <h2 class="section-title" data-i18n="transparency.heading">Your Trust Matters to Us</h2>
+          <p class="section-subtitle" data-i18n="transparency.subheading">Designed to support open access to public pharmacy disclosures aligned with regional pharmacy transparency guidelines.</p>
+        </div>
+        <div id="transparency-grid" class="transparency-grid"></div>
+        <p class="transparency-footnote" data-i18n="transparency.note">
+          Note: This website supports clear digital public disclosure for independent pharmacies. Actual regulatory compliance depends on accurate store data, regular upkeep, and applicable statutory directives.
+        </p>
+      </div>
+    </section>
+
+    <!-- 11. Frequently Asked Questions -->
+    <section id="faq" class="section" data-reveal>
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow" data-i18n="faq.eyebrow">COMMON QUESTIONS</span>
+          <h2 class="section-title" data-i18n="faq.heading">Frequently Asked Questions</h2>
+          <p class="section-subtitle" data-i18n="faq.subheading">Helpful answers about checking medicine availability, prescriptions, and pharmacy details.</p>
+        </div>
+        <div id="faq-list" class="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- 12. Contact & Location -->
+    <section id="contact" class="section section--alt" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="contact.eyebrow">VISIT OR ENQUIRE</span>
+          <h2 class="section-title" data-i18n="contact.heading">Contact &amp; Location</h2>
+          <p class="section-subtitle" data-i18n="contact.subheading">Reach out directly or visit our licensed retail premises during operating hours.</p>
+        </div>
+        <div class="contact-grid">
+          <div id="contact-details-root" class="contact-card"></div>
+          <div id="contact-map-root" class="map-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Printable Pharmacy QR Code Section -->
+    <section id="qr-section" class="section" data-reveal>
+      <div class="container">
+        <div class="qr-panel">
+          <div>
+            <span class="section-eyebrow" data-i18n="qr.eyebrow">COUNTER DISPLAY &amp; QUICK ACCESS</span>
+            <h2 class="section-title" data-i18n="qr.heading">Access Our Pharmacy Information Anytime</h2>
+            <p class="section-subtitle" data-i18n="qr.textEn">Scan to view pharmacy licence details, registered pharmacist information and published medicine availability.</p>
+            <p class="qr-hindi-text" data-i18n="qr.textHi">फार्मेसी का ड्रग लाइसेंस, फार्मासिस्ट की जानकारी एवं दवाओं की उपलब्धता देखने के लिए QR कोड स्कैन करें।</p>
+            <p class="qr-url-preview">
+              <span data-i18n="qr.urlLabel">Destination URL:</span>
+              <code data-qr-url-display>Loading URL...</code>
+            </p>
+            <div class="qr-actions">
+              <button type="button" class="btn btn--primary" data-qr-download>
+                <span data-lucide="download"></span>
+                <span data-i18n="qr.downloadBtn">Download QR Code</span>
+              </button>
+              <a class="btn btn--secondary" href="print-qr.html">
+                <span data-lucide="printer"></span>
+                <span data-i18n="qr.printBtn">Print Counter Display</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="qr-display-box">
+            <div class="qr-canvas-mount" data-qr-mount data-qr-size="400"></div>
+            <span class="qr-display-box__caption" data-pharmacy-name>Aarogya Medicos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 14. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img class="footer-logo" src="assets/images/logo-dark.svg" alt="Aarogya Medicos footer logo" width="220" height="44" data-brand-logo-dark>
+          <p id="footer-pharmacy-desc" class="footer-desc">
+            Aarogya Medicos is committed to providing quality medicines, professional pharmacy services and transparent access to essential pharmacy information for our community.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.colQuickTitle">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home" data-i18n="nav.home">Home</a></li>
+            <li><a href="#medicine-availability" data-i18n="nav.medicines">Medicine Availability</a></li>
+            <li><a href="#drug-licence" data-i18n="nav.licence">Drug Licence</a></li>
+            <li><a href="#registered-pharmacist" data-i18n="nav.pharmacist">Our Pharmacist</a></li>
+            <li><a href="#about-us" data-i18n="nav.about">About Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.colCustomerTitle">Customer Information</h3>
+          <ul class="footer-links">
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            <li><a href="medicines.html" data-i18n="footer.inventoryLink">Complete Medicine List</a></li>
+            <li><a href="print-qr.html" data-i18n="footer.qrLink">Printable QR Display</a></li>
+            <li><a href="privacy-policy.html" data-i18n="footer.privacyLink">Privacy Policy</a></li>
+            <li><a href="disclaimer.html" data-i18n="footer.disclaimerLink">Disclaimer</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.colContactTitle">Contact Details</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <span data-lucide="map-pin"></span>
+              <span id="footer-address">Sample Premises, Demo Market Road, Ayodhya (Illustrative Address) - 224001</span>
+            </li>
+            <li>
+              <span data-lucide="clock"></span>
+              <span id="footer-hours">9:00 AM – 10:00 PM (Sample Timings)</span>
+            </li>
+            <li id="footer-phone-item" class="is-hidden">
+              <span data-lucide="phone"></span>
+              <a id="footer-phone-link" href="#"></a>
+            </li>
+            <li id="footer-email-item" class="is-hidden">
+              <span data-lucide="mail"></span>
+              <a id="footer-email-link" href="#"></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; <span id="footer-year">2026</span> <span data-pharmacy-name>Aarogya Medicos</span>.
+          <span data-i18n="footer.rightsReserved">All Rights Reserved.</span>
+        </div>
+        <div class="footer-developer">
+          <span data-i18n="footer.developedBy">Designed &amp; Developed by</span>
+          <a id="footer-developer-link" href="https://zamify.online" target="_blank" rel="noopener noreferrer">Zamify</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Floating Action Bar -->
+  <aside id="mobile-action-bar" class="mobile-action-bar" aria-label="Quick pharmacy actions"></aside>
+
+  <!-- Back to Top -->
+  <button type="button" id="back-to-top" class="back-to-top" data-i18n-aria="common.backToTop" aria-label="Back to top">
+    <span data-lucide="arrow-up"></span>
+  </button>
+
+  <!-- Deferred Scripts -->
+  <script src="assets/js/vendor/lucide-icons.js" defer></script>
+  <script src="assets/js/vendor/qrcode.min.js" defer></script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/language.js" defer></script>
+  <script src="assets/js/inventory.js" defer></script>
+  <script src="assets/js/qr-code.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

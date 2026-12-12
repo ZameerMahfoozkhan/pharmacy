@@ -1,0 +1,18 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+
+# Python / Build outputs
+__pycache__/
+*.py[cod]
+dist/
+
+# Environment & deployment caches
+.env
+.env.*
+.vercel/
+.netlify/
+node_modules/

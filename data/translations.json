@@ -1,0 +1,674 @@
+{
+  "en": {
+    "meta": {
+      "langLabel": "English",
+      "switchToLabel": "हिंदी",
+      "switchAriaLabel": "Switch language to Hindi"
+    },
+    "demoBanner": {
+      "badge": "Demonstration Site",
+      "text": "Fictional demonstration pharmacy developed by Zamify. Licence numbers, pharmacist details, address, and sample inventory are illustrative placeholders.",
+      "linkText": "Built by Zamify"
+    },
+    "topbar": {
+      "hoursLabel": "Hours:",
+      "demoPhoneNote": "Demo Mode"
+    },
+    "nav": {
+      "home": "Home",
+      "medicines": "Medicine Availability",
+      "licence": "Drug Licence",
+      "pharmacist": "Our Pharmacist",
+      "about": "About Us",
+      "contact": "Contact",
+      "contactBtn": "Contact Pharmacy",
+      "menuOpen": "Open navigation menu",
+      "menuClose": "Close navigation menu"
+    },
+    "hero": {
+      "eyebrow": "YOUR NEIGHBOURHOOD PHARMACY",
+      "heading": "Healthcare You Can Trust, Care You Can Rely On.",
+      "description": "Aarogya Medicos is committed to providing quality medicines, professional pharmacy services and transparent access to essential pharmacy information for our community.",
+      "ctaPrimary": "Check Medicine Availability",
+      "ctaSecondary": "View Pharmacy Licence",
+      "highlight1": "Registered Pharmacist Information",
+      "highlight2": "Public Drug Licence Details",
+      "highlight3": "Medicine Availability Information",
+      "floatingTitle": "Pharmacy Information",
+      "floatingSubtitle": "Accessible Online"
+    },
+    "highlights": {
+      "licenceTitle": "Drug Licence Information",
+      "licenceDesc": "View retail drug licence particulars and licensed premises details publicly.",
+      "pharmacistTitle": "Registered Pharmacist",
+      "pharmacistDesc": "Know the qualified pharmacist supervising responsible medicine dispensing.",
+      "inventoryTitle": "Medicine Availability",
+      "inventoryDesc": "Search our published medicine directory before visiting the store.",
+      "assistanceTitle": "Customer Assistance",
+      "assistanceDesc": "Check store hours, directions, and enquiry options at your convenience."
+    },
+    "inventory": {
+      "sectionEyebrow": "PUBLISHED STOCK DIRECTORY",
+      "heading": "Check Medicine Availability",
+      "subheading": "Explore our published medicine inventory. Please contact the pharmacy directly to confirm current availability.",
+      "statTotal": "Total Listed Medicines",
+      "statAvailable": "Available Medicines",
+      "statUpdated": "Last Confirmed Stock Update",
+      "statStatus": "Inventory Status",
+      "statusDemo": "Illustrative Demo Catalogue",
+      "statusFresh": "Published Record",
+      "statusStale": "Review Recommended (>7 Days Old)",
+      "statusFallback": "Local Fallback Active",
+      "staleNotice": "Published inventory is more than 7 days old. Medicine availability is subject to change. Please contact the pharmacy to confirm current stock before visiting.",
+      "fallbackNotice": "Unable to load live external inventory sheet; showing saved local pharmacy inventory.",
+      "demoNotice": "This table displays illustrative sample records for demonstration purposes and does not represent verified live store stock.",
+      "searchLabel": "Search medicine or generic name",
+      "searchPlaceholder": "Search by medicine or generic name (e.g. Paracetamol, Dolo, Metformin)...",
+      "categoryLabel": "Filter by category",
+      "allCategories": "All Categories",
+      "availabilityLabel": "Filter by availability",
+      "allStatuses": "All Availability",
+      "sortLabel": "Sort order",
+      "sortDefault": "Default Order",
+      "sortAZ": "Name (A – Z)",
+      "sortZA": "Name (Z – A)",
+      "clearFilters": "Clear Filters",
+      "rxOnlyLabel": "Prescription Required",
+      "rxOnlyAll": "All Medicines",
+      "rxOnlyYes": "Prescription (Rx) Listed",
+      "rxOnlyNo": "General / OTC Listed",
+      "resultsShowing": "Showing",
+      "resultsOf": "of",
+      "resultsItems": "items",
+      "colSr": "Sr. No.",
+      "colMedicine": "Medicine Name",
+      "colGeneric": "Generic Name",
+      "colStrength": "Strength",
+      "colCategory": "Category",
+      "colAvailability": "Availability",
+      "colManufacturer": "Manufacturer",
+      "colPackSize": "Pack Size",
+      "colPtr": "PTR (₹)",
+      "colPtc": "PTC (₹)",
+      "rxTag": "Rx Required",
+      "statusAvailable": "Available",
+      "statusLimited": "Limited Stock",
+      "statusOut": "Out of Stock",
+      "noResultsTitle": "No matching medicines found",
+      "noResultsDesc": "Try adjusting your search keywords or clearing active filters. You may also contact the pharmacy counter directly to enquire.",
+      "prevPage": "Previous",
+      "nextPage": "Next",
+      "pageLabel": "Page",
+      "viewCompleteBtn": "View Complete Medicine List",
+      "disclaimer": "Medicine availability is subject to change. Please contact the pharmacy to confirm current stock before visiting.",
+      "backToHome": "Back to Pharmacy Home",
+      "fullPageTitle": "Complete Published Medicine Inventory",
+      "fullPageSubtitle": "Search, filter and sort the complete published directory of medicines and healthcare essentials.",
+      "perPageLabel": "Rows per page"
+    },
+    "licence": {
+      "eyebrow": "PUBLIC REGULATORY DISCLOSURE",
+      "heading": "Drug Licence & Pharmacy Information",
+      "subheading": "We believe in transparency and providing easy access to essential pharmacy information.",
+      "panelTitle": "Retail Pharmacy Licence Particulars",
+      "sampleBadge": "Illustrative Sample Data",
+      "fieldLegalName": "Legal Pharmacy Name",
+      "fieldTradeName": "Trade Name",
+      "fieldHolder": "Pharmacy Owner / Licence Holder",
+      "fieldAddress": "Licensed Premises Address",
+      "fieldForm": "Licence Form",
+      "fieldNumber": "Retail Drug Licence Number",
+      "fieldType": "Licence Type / Scope",
+      "fieldAuthority": "Issuing Authority",
+      "fieldIssueDate": "Licence Issue Date",
+      "fieldValidity": "Validity / Retention Note",
+      "docTitle": "Licence Document Preview",
+      "docSampleText": "Demonstration mode shows clearly identified sample fields without fabricating government-issued documents. Verified licence scans can be enabled during real pharmacy deployment.",
+      "docViewBtn": "View Verified Licence Document"
+    },
+    "pharmacist": {
+      "eyebrow": "QUALIFIED OVERSIGHT",
+      "heading": "Meet Our Registered Pharmacist",
+      "subheading": "Trained pharmacy supervision supporting safe medicine dispensing and patient awareness.",
+      "photoCaptionDemo": "Illustrative sample photograph — not an active personal registration record",
+      "labelQualification": "Qualification",
+      "labelRegNumber": "Pharmacy Council Registration No.",
+      "labelAuthority": "Registration Authority",
+      "labelRole": "Role",
+      "labelExperience": "Experience",
+      "labelAvailability": "Availability / Store Hours",
+      "dispensingTitle": "Responsible Dispensing & Guidance",
+      "dispensingText": "Medicines requiring a prescription are dispensed strictly against a valid medical practitioner's prescription in accordance with applicable pharmacy rules. For dosage instructions or medical advice, please consult your doctor."
+    },
+    "about": {
+      "eyebrow": "ABOUT THE PHARMACY",
+      "heading": "About Aarogya Medicos",
+      "subheading": "Committed to community healthcare reliability and transparent pharmacy information.",
+      "point1Title": "Quality & Proper Storage",
+      "point1Desc": "Focus on authentic medicines sourced through authorised distribution channels with appropriate storage care.",
+      "point2Title": "Easy Information Access",
+      "point2Desc": "Clear online visibility into published medicine stock, pharmacy timings, and public licence particulars.",
+      "point3Title": "Helpful Counter Enquiries",
+      "point3Desc": "Approachable neighbourhood counter support to confirm availability before you make a trip.",
+      "point4Title": "Pharmacist Guidance",
+      "point4Desc": "Dispensing supervised by a registered pharmacist with clear prescription and safety awareness."
+    },
+    "categories": {
+      "eyebrow": "ESSENTIAL CARE RANGE",
+      "heading": "Products & Healthcare Categories",
+      "subheading": "Browse the common medicine and healthcare product categories carried by a neighbourhood pharmacy. Prescription medicines require a valid doctor's prescription.",
+      "browseLink": "View in inventory",
+      "items": [
+        {
+          "title": "Prescription Medicines",
+          "desc": "Scheduled medicines dispensed strictly against a valid medical prescription.",
+          "filterType": "rx",
+          "filterValue": "rx"
+        },
+        {
+          "title": "General Healthcare",
+          "desc": "Everyday relief for fever, common cold, acidity, digestion, and oral rehydration.",
+          "filterType": "group",
+          "filterValue": "general"
+        },
+        {
+          "title": "Vitamins & Supplements",
+          "desc": "Daily multivitamins, calcium, vitamin D3, iron tonics, and nutritional support.",
+          "filterType": "category",
+          "filterValue": "Vitamins & Supplements"
+        },
+        {
+          "title": "Diabetes Care",
+          "desc": "Prescribed diabetes therapies, blood glucose test strips, and monitoring supplies.",
+          "filterType": "category",
+          "filterValue": "Diabetes Care"
+        },
+        {
+          "title": "Baby & Mother Care",
+          "desc": "Gentle baby hygiene essentials, diapers, rash care, and paediatric drops.",
+          "filterType": "category",
+          "filterValue": "Baby & Mother Care"
+        },
+        {
+          "title": "First Aid Essentials",
+          "desc": "Antiseptics, sterile cotton, adhesive bandages, crepe rolls, and wound care.",
+          "filterType": "category",
+          "filterValue": "First Aid"
+        },
+        {
+          "title": "Personal Care",
+          "desc": "Oral hygiene, skin cleansers, medicated washes, and daily hygiene products.",
+          "filterType": "group",
+          "filterValue": "personal"
+        },
+        {
+          "title": "Healthcare Devices",
+          "desc": "Digital BP monitors, thermometers, glucometers, pulse oximeters, and nebulizers.",
+          "filterType": "category",
+          "filterValue": "Healthcare Devices"
+        }
+      ]
+    },
+    "transparency": {
+      "eyebrow": "TRANSPARENCY & PUBLIC ACCESS",
+      "heading": "Your Trust Matters to Us",
+      "subheading": "Designed to support open access to public pharmacy disclosures aligned with regional pharmacy transparency guidelines.",
+      "note": "Note: This website supports clear digital public disclosure for independent pharmacies. Actual regulatory compliance depends on accurate store data, regular upkeep, and applicable statutory directives.",
+      "items": [
+        {
+          "title": "Drug Licence Details",
+          "desc": "Clear visibility of Form 20 & Form 21 retail drug licence particulars and licensing authority."
+        },
+        {
+          "title": "Registered Pharmacist Info",
+          "desc": "Public profile showing pharmacist name, qualification, and State Pharmacy Council registration."
+        },
+        {
+          "title": "Licensed Premises Address",
+          "desc": "Unambiguous display of the registered shop address and operating hours for visitors."
+        },
+        {
+          "title": "Published Medicine Inventory",
+          "desc": "Searchable stock list showing actual last confirmed update date without automated date faking."
+        },
+        {
+          "title": "Direct Pharmacy Enquiries",
+          "desc": "Convenient direct phone, WhatsApp, or in-person counter verification without middlemen."
+        },
+        {
+          "title": "QR-Based Website Access",
+          "desc": "Scannable counter QR poster enabling walk-in customers to open pharmacy info instantly."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "COMMON QUESTIONS",
+      "heading": "Frequently Asked Questions",
+      "subheading": "Helpful answers about checking medicine availability, prescriptions, and pharmacy details.",
+      "items": [
+        {
+          "q": "How can I check whether a medicine is available?",
+          "a": "Search the published medicine inventory on this website by brand or generic name, then contact the pharmacy directly to confirm live counter availability before visiting."
+        },
+        {
+          "q": "Where can I view the pharmacy's drug licence information?",
+          "a": "You can review the pharmacy's published licensing details, licence holder name, and premises address in the Drug Licence & Pharmacy Information section."
+        },
+        {
+          "q": "Who is the registered pharmacist?",
+          "a": "Details of the registered pharmacist, including qualification, Pharmacy Council registration number, and availability hours, are shown in the Registered Pharmacist section."
+        },
+        {
+          "q": "Can I purchase medicines directly through this website?",
+          "a": "No. This is an informational pharmacy website designed to share public disclosures and published medicine availability. Customers should contact or visit the pharmacy directly."
+        },
+        {
+          "q": "Do I need a prescription to purchase medicines?",
+          "a": "Yes, medicines classified as prescription-only under applicable Indian laws are dispensed strictly against a valid prescription from a registered medical practitioner."
+        },
+        {
+          "q": "How frequently is the stock information updated?",
+          "a": "Please refer to the exact 'Last Confirmed Stock Update' date shown above the medicine inventory table. The date reflects the last time the store published or confirmed its list."
+        },
+        {
+          "q": "How can I contact the pharmacy?",
+          "a": "Configured phone, WhatsApp, and email contact options are displayed in the Contact & Location section and top header. In demonstration mode, sample placeholders are shown instead of live numbers."
+        },
+        {
+          "q": "Where is the pharmacy located?",
+          "a": "Refer to the licensed premises address and Google Maps directions link (when configured for an active pharmacy) in the Contact & Location section."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "VISIT OR ENQUIRE",
+      "heading": "Contact & Location",
+      "subheading": "Reach out directly or visit our licensed retail premises during operating hours.",
+      "labelAddress": "Licensed Premises Address",
+      "labelHours": "Operating Hours",
+      "labelPhone": "Phone Number",
+      "labelWhatsapp": "WhatsApp Enquiry",
+      "labelEmail": "Email Address",
+      "btnCall": "Call Pharmacy",
+      "btnWhatsapp": "WhatsApp Pharmacy",
+      "btnDirections": "Get Directions",
+      "btnEmail": "Send Email",
+      "demoPlaceholderNotice": "Demonstration Mode: Live telephone, WhatsApp, email, and map pin links are hidden until a real pharmacy's verified contact details are configured.",
+      "mapDemoTitle": "Location Placeholder (Ayodhya, Uttar Pradesh)",
+      "mapDemoDesc": "For this demonstration site, an interactive map pin is intentionally omitted so no real neighbouring shop is misidentified. Add a verified Google Maps embed URL in pharmacy-config.json for client launches."
+    },
+    "qr": {
+      "eyebrow": "COUNTER DISPLAY & QUICK ACCESS",
+      "heading": "Access Our Pharmacy Information Anytime",
+      "textEn": "Scan to view pharmacy licence details, registered pharmacist information and published medicine availability.",
+      "textHi": "फार्मेसी का ड्रग लाइसेंस, फार्मासिस्ट की जानकारी एवं दवाओं की उपलब्धता देखने के लिए QR कोड स्कैन करें।",
+      "urlLabel": "Destination URL:",
+      "downloadBtn": "Download QR Code",
+      "printBtn": "Print Counter Display",
+      "printPageTitle": "Pharmacy Information Desk Display",
+      "printScanPrompt": "Scan with your phone camera",
+      "printBackBtn": "Back to Website",
+      "printNowBtn": "Print A5 Display",
+      "printPoweredBy": "Designed by"
+    },
+    "footer": {
+      "colInfoTitle": "Pharmacy Information",
+      "colQuickTitle": "Quick Links",
+      "colCustomerTitle": "Customer Information",
+      "colContactTitle": "Contact Details",
+      "hoursLink": "Opening Hours",
+      "privacyLink": "Privacy Policy",
+      "disclaimerLink": "Disclaimer",
+      "inventoryLink": "Complete Medicine List",
+      "qrLink": "Printable QR Display",
+      "rightsReserved": "All Rights Reserved.",
+      "developedBy": "Designed & Developed by"
+    },
+    "mobileBar": {
+      "call": "Call Pharmacy",
+      "whatsapp": "WhatsApp",
+      "directions": "Directions",
+      "demoLabel": "Demo Mode — Configure Contact"
+    },
+    "common": {
+      "backToTop": "Back to top",
+      "home": "Home"
+    }
+  },
+  "hi": {
+    "meta": {
+      "langLabel": "हिंदी",
+      "switchToLabel": "English",
+      "switchAriaLabel": "भाषा को अंग्रेजी में बदलें"
+    },
+    "demoBanner": {
+      "badge": "डेमो वेबसाइट",
+      "text": "यह Zamify द्वारा तैयार एक काल्पनिक डेमो फार्मेसी वेबसाइट है। यहाँ दिए गए लाइसेंस नंबर, फार्मासिस्ट विवरण, पता और दवा सूची केवल उदाहरण हैं।",
+      "linkText": "Zamify द्वारा निर्मित"
+    },
+    "topbar": {
+      "hoursLabel": "समय:",
+      "demoPhoneNote": "डेमो मोड"
+    },
+    "nav": {
+      "home": "होम",
+      "medicines": "दवा उपलब्धता",
+      "licence": "ड्रग लाइसेंस",
+      "pharmacist": "हमारे फार्मासिस्ट",
+      "about": "हमारे बारे में",
+      "contact": "संपर्क",
+      "contactBtn": "फार्मेसी से संपर्क करें",
+      "menuOpen": "नेविगेशन मेनू खोलें",
+      "menuClose": "नेविगेशन मेनू बंद करें"
+    },
+    "hero": {
+      "eyebrow": "आपकी पड़ोस की फार्मेसी",
+      "heading": "विश्वसनीय स्वास्थ्य सेवा, देखभाल जिस पर आप भरोसा कर सकें।",
+      "description": "आरोग्य मेडिकोज़ हमारे समुदाय को गुणवत्तापूर्ण दवाइयाँ, पेशेवर फार्मेसी सेवाएं और आवश्यक फार्मेसी जानकारी तक पारदर्शी पहुँच प्रदान करने के लिए प्रतिबद्ध है।",
+      "ctaPrimary": "दवा की उपलब्धता देखें",
+      "ctaSecondary": "फार्मेसी लाइसेंस देखें",
+      "highlight1": "पंजीकृत फार्मासिस्ट विवरण",
+      "highlight2": "सार्वजनिक ड्रग लाइसेंस जानकारी",
+      "highlight3": "दवा उपलब्धता सूची",
+      "floatingTitle": "फार्मेसी जानकारी",
+      "floatingSubtitle": "ऑनलाइन उपलब्ध"
+    },
+    "highlights": {
+      "licenceTitle": "ड्रग लाइसेंस जानकारी",
+      "licenceDesc": "खुदरा ड्रग लाइसेंस विवरण और लाइसेंस प्राप्त परिसर की जानकारी देखें।",
+      "pharmacistTitle": "पंजीकृत फार्मासिस्ट",
+      "pharmacistDesc": "जिम्मेदार दवा वितरण की देखरेख करने वाले योग्य फार्मासिस्ट को जानें।",
+      "inventoryTitle": "दवा की उपलब्धता",
+      "inventoryDesc": "स्टोर पर आने से पहले हमारी प्रकाशित दवा सूची खोजें।",
+      "assistanceTitle": "ग्राहक सहायता",
+      "assistanceDesc": "अपनी सुविधा के अनुसार स्टोर का समय, दिशा-निर्देश और संपर्क विकल्प देखें।"
+    },
+    "inventory": {
+      "sectionEyebrow": "प्रकाशित स्टॉक निर्देशिका",
+      "heading": "दवा की उपलब्धता जांचें",
+      "subheading": "हमारी प्रकाशित दवा सूची देखें। वर्तमान उपलब्धता की पुष्टि करने के लिए कृपया सीधे फार्मेसी से संपर्क करें।",
+      "statTotal": "कुल सूचीबद्ध दवाइयाँ",
+      "statAvailable": "उपलब्ध दवाइयाँ",
+      "statUpdated": "अंतिम स्टॉक पुष्टि तिथि",
+      "statStatus": "इन्वेंटरी स्थिति",
+      "statusDemo": "उदाहरणात्मक डेमो सूची",
+      "statusFresh": "प्रकाशित रिकॉर्ड",
+      "statusStale": "पुनः पुष्टि आवश्यक (>7 दिन पुरानी)",
+      "statusFallback": "स्थानीय बैकअप डेटा सक्रिय",
+      "staleNotice": "प्रकाशित सूची 7 दिनों से अधिक पुरानी है। दवा की उपलब्धता बदल सकती है; कृपया आने से पहले फार्मेसी से पुष्टि करें।",
+      "fallbackNotice": "बाहरी डेटा लोड नहीं हो सका; सहेजी गई स्थानीय दवा सूची दिखाई जा रही है।",
+      "demoNotice": "यह तालिका केवल प्रदर्शन के लिए उदाहरणात्मक नमूना प्रविष्टियाँ दिखाती है और वास्तविक स्टॉक का प्रमाण नहीं है।",
+      "searchLabel": "दवा या जेनेरिक नाम खोजें",
+      "searchPlaceholder": "दवा या जेनेरिक नाम से खोजें (जैसे Paracetamol, Dolo, Metformin)...",
+      "categoryLabel": "श्रेणी के अनुसार फ़िल्टर करें",
+      "allCategories": "सभी श्रेणियाँ",
+      "availabilityLabel": "उपलब्धता के अनुसार फ़िल्टर करें",
+      "allStatuses": "सभी स्थितियाँ",
+      "sortLabel": "क्रमबद्ध करें",
+      "sortDefault": "डिफ़ॉल्ट क्रम",
+      "sortAZ": "नाम (A – Z)",
+      "sortZA": "नाम (Z – A)",
+      "clearFilters": "फ़िल्टर हटाएँ",
+      "rxOnlyLabel": "प्रिस्क्रिप्शन आवश्यकता",
+      "rxOnlyAll": "सभी दवाइयाँ",
+      "rxOnlyYes": "प्रिस्क्रिप्शन (Rx) आवश्यक",
+      "rxOnlyNo": "सामान्य / OTC उत्पाद",
+      "resultsShowing": "प्रदर्शित:",
+      "resultsOf": "में से",
+      "resultsItems": "प्रविष्टियाँ",
+      "colSr": "क्र. सं.",
+      "colMedicine": "दवा का नाम",
+      "colGeneric": "जेनेरिक नाम",
+      "colStrength": "स्ट्रेंथ",
+      "colCategory": "श्रेणी",
+      "colAvailability": "उपलब्धता",
+      "colManufacturer": "निर्माता",
+      "colPackSize": "पैक आकार",
+      "colPtr": "PTR (₹)",
+      "colPtc": "PTC (₹)",
+      "rxTag": "Rx आवश्यक",
+      "statusAvailable": "उपलब्ध",
+      "statusLimited": "सीमित स्टॉक",
+      "statusOut": "स्टॉक में नहीं",
+      "noResultsTitle": "कोई मिलती-जुलती दवा नहीं मिली",
+      "noResultsDesc": "कृपया खोज शब्द बदलें या सक्रिय फ़िल्टर साफ़ करें। सीधे जानकारी के लिए आप फार्मेसी काउंटर से संपर्क कर सकते हैं।",
+      "prevPage": "पिछला",
+      "nextPage": "अगला",
+      "pageLabel": "पृष्ठ",
+      "viewCompleteBtn": "पूरी दवा सूची देखें",
+      "disclaimer": "दवा की उपलब्धता परिवर्तनशील है। कृपया दुकान पर आने से पहले फार्मेसी से वर्तमान स्टॉक की पुष्टि कर लें।",
+      "backToHome": "मुख्य पृष्ठ पर लौटें",
+      "fullPageTitle": "संपूर्ण प्रकाशित दवा सूची",
+      "fullPageSubtitle": "प्रकाशित दवाओं और स्वास्थ्य उत्पादों की पूरी सूची खोजें, फ़िल्टर करें और क्रमबद्ध करें।",
+      "perPageLabel": "प्रति पृष्ठ पंक्तियाँ"
+    },
+    "licence": {
+      "eyebrow": "सार्वजनिक नियामक जानकारी",
+      "heading": "ड्रग लाइसेंस एवं फार्मेसी विवरण",
+      "subheading": "हम पारदर्शिता और आवश्यक फार्मेसी जानकारी तक आसान पहुँच प्रदान करने में विश्वास रखते हैं।",
+      "panelTitle": "खुदरा फार्मेसी लाइसेंस विवरण",
+      "sampleBadge": "उदाहरणात्मक नमूना डेटा",
+      "fieldLegalName": "वैधानिक फार्मेसी नाम",
+      "fieldTradeName": "व्यावसायिक नाम",
+      "fieldHolder": "फार्मेसी स्वामी / लाइसेंस धारक",
+      "fieldAddress": "लाइसेंस प्राप्त परिसर का पता",
+      "fieldForm": "लाइसेंस फॉर्म",
+      "fieldNumber": "खुदरा ड्रग लाइसेंस संख्या",
+      "fieldType": "लाइसेंस प्रकार / श्रेणी",
+      "fieldAuthority": "जारी करने वाला प्राधिकरण",
+      "fieldIssueDate": "लाइसेंस जारी होने की तिथि",
+      "fieldValidity": "वैधता / विवरण टिप्पणी",
+      "docTitle": "लाइसेंस दस्तावेज़ पूर्वावलोकन",
+      "docSampleText": "डेमो मोड में बिना किसी सरकारी दस्तावेज़ की नकल किए केवल स्पष्ट नमूना विवरण दिखाए जाते हैं। वास्तविक फार्मेसी वेबसाइट पर सत्यापित लाइसेंस प्रति जोड़ी जा सकती है।",
+      "docViewBtn": "सत्यापित लाइसेंस दस्तावेज़ देखें"
+    },
+    "pharmacist": {
+      "eyebrow": "योग्य देखरेख",
+      "heading": "हमारे पंजीकृत फार्मासिस्ट से मिलें",
+      "subheading": "सुरक्षित दवा वितरण और ग्राहक जागरूकता के लिए प्रशिक्षित फार्मासिस्ट की निगरानी।",
+      "photoCaptionDemo": "उदाहरणात्मक नमूना तस्वीर — किसी वास्तविक पंजीकरण का प्रतीक नहीं",
+      "labelQualification": "शैक्षणिक योग्यता",
+      "labelRegNumber": "फार्मेसी काउंसिल पंजीकरण सं.",
+      "labelAuthority": "पंजीकरण प्राधिकरण",
+      "labelRole": "पद / भूमिका",
+      "labelExperience": "अनुभव",
+      "labelAvailability": "उपलब्धता / स्टोर समय",
+      "dispensingTitle": "जिम्मेदार दवा वितरण एवं मार्गदर्शन",
+      "dispensingText": "प्रिस्क्रिप्शन के अधीन आने वाली दवाइयाँ केवल पंजीकृत चिकित्सक के वैध पर्चे के आधार पर ही दी जाती हैं। खुराक या चिकित्सकीय सलाह के लिए कृपया अपने डॉक्टर से परामर्श लें।"
+    },
+    "about": {
+      "eyebrow": "फार्मेसी के बारे में",
+      "heading": "आरोग्य मेडिकोज़ के बारे में",
+      "subheading": "समुदाय की स्वास्थ्य सेवा आवश्यकताओं और पारदर्शी फार्मेसी जानकारी के प्रति समर्पित।",
+      "point1Title": "गुणवत्ता एवं उचित भंडारण",
+      "point1Desc": "अधिकृत वितरकों से प्राप्त प्रामाणिक दवाओं और उनके उचित तापमान-आधारित भंडारण पर विशेष ध्यान।",
+      "point2Title": "जानकारी तक आसान पहुँच",
+      "point2Desc": "प्रकाशित दवा सूची, स्टोर के समय और सार्वजनिक लाइसेंस विवरण की स्पष्ट ऑनलाइन उपलब्धता।",
+      "point3Title": "सहयोगी काउंटर सहायता",
+      "point3Desc": "दुकान आने से पहले दवा की उपलब्धता की पुष्टि करने हेतु सहज पूछताछ सुविधा।",
+      "point4Title": "फार्मासिस्ट मार्गदर्शन",
+      "point4Desc": "पंजीकृत फार्मासिस्ट की देखरेख में दवा वितरण और प्रिस्क्रिप्शन नियमों का पालन।"
+    },
+    "categories": {
+      "eyebrow": "आवश्यक देखभाल श्रेणियाँ",
+      "heading": "उत्पाद एवं स्वास्थ्य देखभाल श्रेणियाँ",
+      "subheading": "पड़ोस की फार्मेसी में उपलब्ध सामान्य दवाओं और स्वास्थ्य श्रेणियों को देखें। प्रिस्क्रिप्शन दवाओं के लिए वैध चिकित्सक का पर्चा अनिवार्य है।",
+      "browseLink": "सूची में देखें",
+      "items": [
+        {
+          "title": "प्रिस्क्रिप्शन दवाइयाँ",
+          "desc": "निर्धारित शेड्यूल दवाइयाँ जो केवल वैध डॉक्टर के पर्चे पर ही उपलब्ध कराई जाती हैं।",
+          "filterType": "rx",
+          "filterValue": "rx"
+        },
+        {
+          "title": "सामान्य स्वास्थ्य देखभाल",
+          "desc": "बुखार, सामान्य सर्दी, एसिडिटी, पाचन और ओरल रिहाइड्रेशन के लिए दैनिक राहत उत्पाद।",
+          "filterType": "group",
+          "filterValue": "general"
+        },
+        {
+          "title": "विटामिन एवं सप्लीमेंट्स",
+          "desc": "दैनिक मल्टीविटामिन, कैल्शियम, विटामिन D3, आयरन टॉनिक और पोषण सहायता।",
+          "filterType": "category",
+          "filterValue": "Vitamins & Supplements"
+        },
+        {
+          "title": "मधुमेह देखभाल (डायबिटीज केयर)",
+          "desc": "निर्धारित मधुमेह दवाइयाँ, ब्लड ग्लूकोज टेस्ट स्ट्रिप्स और मॉनिटरिंग सामग्री।",
+          "filterType": "category",
+          "filterValue": "Diabetes Care"
+        },
+        {
+          "title": "शिशु एवं मातृ देखभाल",
+          "desc": "सौम्य बेबी हाइजीन उत्पाद, डायपर, रैश क्रीम और बाल चिकित्सा ड्रॉप्स।",
+          "filterType": "category",
+          "filterValue": "Baby & Mother Care"
+        },
+        {
+          "title": "प्राथमिक चिकित्सा (फर्स्ट एड)",
+          "desc": "एंटीसेप्टिक घोल, स्टेराइल कॉटन, चिपकने वाली पट्टियाँ, क्रेप बैंडेज और घाव देखभाल।",
+          "filterType": "category",
+          "filterValue": "First Aid"
+        },
+        {
+          "title": "व्यक्तिगत देखभाल",
+          "desc": "मुख स्वच्छता, सौम्य स्किन क्लींजर, मेडिकेटेड वॉश और दैनिक स्वच्छता उत्पाद।",
+          "filterType": "group",
+          "filterValue": "personal"
+        },
+        {
+          "title": "स्वास्थ्य उपकरण",
+          "desc": "डिजिटल बीपी मॉनिटर, थर्मामीटर, ग्लूकोमीटर, पल्स ऑक्सीमीटर और नेबुलाइज़र।",
+          "filterType": "category",
+          "filterValue": "Healthcare Devices"
+        }
+      ]
+    },
+    "transparency": {
+      "eyebrow": "पारदर्शिता एवं सार्वजनिक पहुँच",
+      "heading": "आपका विश्वास हमारे लिए महत्वपूर्ण है",
+      "subheading": "क्षेत्रीय फार्मेसी पारदर्शिता दिशानिर्देशों के अनुरूप सार्वजनिक जानकारी की स्पष्ट डिजिटल प्रस्तुति।",
+      "note": "नोट: यह वेबसाइट स्वतंत्र फार्मेसियों के लिए सार्वजनिक जानकारी साझा करने में सहायक है। वास्तविक विनियामक अनुपालन सटीक जानकारी, नियमित अद्यतन और लागू सरकारी निर्देशों पर निर्भर करता है।",
+      "items": [
+        {
+          "title": "ड्रग लाइसेंस विवरण",
+          "desc": "फॉर्म 20 और फॉर्म 21 खुदरा ड्रग लाइसेंस और जारीकर्ता प्राधिकरण की स्पष्ट जानकारी।"
+        },
+        {
+          "title": "पंजीकृत फार्मासिस्ट विवरण",
+          "desc": "फार्मासिस्ट का नाम, योग्यता और राज्य फार्मेसी काउंसिल पंजीकरण संख्या की जानकारी।"
+        },
+        {
+          "title": "लाइसेंस प्राप्त परिसर पता",
+          "desc": "ग्राहकों के लिए पंजीकृत दुकान का स्पष्ट पता और संचालन समय प्रदर्शित किया जाता है।"
+        },
+        {
+          "title": "प्रकाशित दवा स्टॉक सूची",
+          "desc": "अंतिम वास्तविक पुष्टि तिथि के साथ खोजने योग्य दवा सूची (बिना किसी स्वचालित झूठी तिथि के)।"
+        },
+        {
+          "title": "सीधी फार्मेसी पूछताछ",
+          "desc": "बिना किसी बिचौलिए के सीधे फोन, व्हाट्सएप या काउंटर से पुष्टि करने की सुविधा।"
+        },
+        {
+          "title": "QR कोड आधारित पहुँच",
+          "desc": "दुकान के काउंटर पर स्कैन योग्य QR डिस्प्ले जिससे ग्राहक तुरंत जानकारी देख सकें।"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "सामान्य प्रश्न",
+      "heading": "अक्सर पूछे जाने वाले प्रश्न",
+      "subheading": "दवा उपलब्धता, प्रिस्क्रिप्शन और फार्मेसी जानकारी से जुड़े उपयोगी उत्तर।",
+      "items": [
+        {
+          "q": "मैं कैसे जांच सकता हूँ कि कोई दवा उपलब्ध है या नहीं?",
+          "a": "आप इस वेबसाइट पर प्रकाशित दवा सूची में दवा या जेनेरिक नाम से खोज कर सकते हैं और दुकान पर आने से पहले वर्तमान उपलब्धता की पुष्टि हेतु फार्मेसी से संपर्क कर सकते हैं।"
+        },
+        {
+          "q": "फार्मेसी का ड्रग लाइसेंस विवरण कहाँ देखा जा सकता है?",
+          "a": "ड्रग लाइसेंस एवं फार्मेसी विवरण अनुभाग में आप फार्मेसी का प्रकाशित लाइसेंस विवरण, लाइसेंस धारक और परिसर का पता देख सकते हैं।"
+        },
+        {
+          "q": "पंजीकृत फार्मासिस्ट कौन हैं?",
+          "a": "पंजीकृत फार्मासिस्ट का नाम, योग्यता, फार्मेसी काउंसिल पंजीकरण संख्या और उपलब्धता समय 'हमारे फार्मासिस्ट' अनुभाग में दिया गया है।"
+        },
+        {
+          "q": "क्या मैं इस वेबसाइट से सीधे दवाइयाँ खरीद सकता हूँ?",
+          "a": "नहीं। यह एक सूचनात्मक फार्मेसी वेबसाइट है जो सार्वजनिक जानकारी और दवा उपलब्धता दिखाती है। कृपया दवा लेने के लिए सीधे फार्मेसी से संपर्क करें या स्टोर पर आएं।"
+        },
+        {
+          "q": "क्या दवा खरीदने के लिए डॉक्टर का पर्चा (प्रिस्क्रिप्शन) आवश्यक है?",
+          "a": "जी हाँ, लागू भारतीय नियमों के अंतर्गत आने वाली प्रिस्क्रिप्शन दवाइयाँ केवल पंजीकृत डॉक्टर के वैध पर्चे के साथ ही दी जाती हैं।"
+        },
+        {
+          "q": "स्टॉक की जानकारी कितनी बार अपडेट की जाती है?",
+          "a": "कृपया दवा तालिका के ऊपर दिखाई गई 'अंतिम स्टॉक पुष्टि तिथि' देखें। यह तिथि बताती है कि स्टोर ने अंतिम बार सूची कब अपडेट की थी।"
+        },
+        {
+          "q": "मैं फार्मेसी से कैसे संपर्क कर सकता हूँ?",
+          "a": "संपर्क और स्थान अनुभाग में कॉन्फ़िगर किए गए फोन, व्हाट्सएप और ईमेल विकल्प उपलब्ध हैं। डेमो मोड में सक्रिय नंबरों की जगह केवल नमूना जानकारी दिखाई जाती है।"
+        },
+        {
+          "q": "फार्मेसी कहाँ स्थित है?",
+          "a": "संपर्क और स्थान अनुभाग में लाइसेंस प्राप्त परिसर का पता और (सक्रिय स्टोर के लिए) गूगल मैप्स दिशा-निर्देश लिंक दिया गया है।"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "दुकान पर पधारें या संपर्क करें",
+      "heading": "संपर्क एवं स्थान",
+      "subheading": "खुलने के समय के दौरान सीधे संपर्क करें या हमारे लाइसेंस प्राप्त परिसर में आएं।",
+      "labelAddress": "लाइसेंस प्राप्त परिसर का पता",
+      "labelHours": "संचालन समय",
+      "labelPhone": "फोन नंबर",
+      "labelWhatsapp": "व्हाट्सएप पूछताछ",
+      "labelEmail": "ईमेल पता",
+      "btnCall": "फार्मेसी को कॉल करें",
+      "btnWhatsapp": "व्हाट्सएप पर पूछें",
+      "btnDirections": "दिशा-निर्देश देखें",
+      "btnEmail": "ईमेल भेजें",
+      "demoPlaceholderNotice": "डेमो मोड: जब तक किसी वास्तविक फार्मेसी का सत्यापित संपर्क विवरण कॉन्फ़िगर न किया जाए, तब तक सक्रिय फोन, व्हाट्सएप, ईमेल और मैप पिन लिंक छिपे रहते हैं।",
+      "mapDemoTitle": "स्थान प्लेसहोल्डर (अयोध्या, उत्तर प्रदेश)",
+      "mapDemoDesc": "इस डेमो वेबसाइट में जानबूझकर कोई लाइव मैप पिन नहीं जोड़ा गया है ताकि किसी वास्तविक दुकान की गलत पहचान न हो। वास्तविक ग्राहक के लिए config में Google Maps लिंक जोड़ें।"
+    },
+    "qr": {
+      "eyebrow": "काउंटर डिस्प्ले एवं त्वरित पहुँच",
+      "heading": "हमारी फार्मेसी की जानकारी कभी भी देखें",
+      "textEn": "Scan to view pharmacy licence details, registered pharmacist information and published medicine availability.",
+      "textHi": "फार्मेसी का ड्रग लाइसेंस, फार्मासिस्ट की जानकारी एवं दवाओं की उपलब्धता देखने के लिए QR कोड स्कैन करें।",
+      "urlLabel": "वेबसाइट लिंक:",
+      "downloadBtn": "QR कोड डाउनलोड करें",
+      "printBtn": "काउंटर डिस्प्ले प्रिंट करें",
+      "printPageTitle": "फार्मेसी सूचना काउंटर डिस्प्ले",
+      "printScanPrompt": "अपने फोन के कैमरे से स्कैन करें",
+      "printBackBtn": "वेबसाइट पर लौटें",
+      "printNowBtn": "A5 डिस्प्ले प्रिंट करें",
+      "printPoweredBy": "निर्मित:"
+    },
+    "footer": {
+      "colInfoTitle": "फार्मेसी जानकारी",
+      "colQuickTitle": "त्वरित लिंक",
+      "colCustomerTitle": "ग्राहक जानकारी",
+      "colContactTitle": "संपर्क विवरण",
+      "hoursLink": "खुलने का समय",
+      "privacyLink": "गोपनीयता नीति",
+      "disclaimerLink": "अस्वीकरण (डिस्क्लेमर)",
+      "inventoryLink": "संपूर्ण दवा सूची",
+      "qrLink": "प्रिंट करने योग्य QR डिस्प्ले",
+      "rightsReserved": "सर्वाधिकार सुरक्षित।",
+      "developedBy": "डिज़ाइन एवं विकास:"
+    },
+    "mobileBar": {
+      "call": "कॉल करें",
+      "whatsapp": "व्हाट्सएप",
+      "directions": "दिशा-निर्देश",
+      "demoLabel": "डेमो मोड — संपर्क सेट करें"
+    },
+    "common": {
+      "backToTop": "ऊपर जाएं",
+      "home": "होम"
+    }
+  }
+}

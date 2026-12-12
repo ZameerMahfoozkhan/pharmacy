@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" width="280" height="56" role="img" aria-label="Aarogya Medicos footer logo">
+  <rect x="2" y="4" width="48" height="48" rx="12" fill="#FFFFFF" fill-opacity="0.12"/>
+  <rect x="2.75" y="4.75" width="46.5" height="46.5" rx="11.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.5"/>
+  <path d="M26 14C22.686 14 20 16.686 20 20V36C20 39.314 22.686 42 26 42C29.314 42 32 39.314 32 36V20C32 16.686 29.314 14 26 14Z" fill="#FFFFFF"/>
+  <path d="M20 28H32V36C32 39.314 29.314 42 26 42C22.686 42 20 39.314 20 36V28Z" fill="#8FE0CF"/>
+  <path d="M14 28C14 23.582 17.582 20 22 20H30C34.418 20 38 23.582 38 28C38 28 34.5 29.8 30 29.8H22C17.5 29.8 14 28 14 28Z" fill="#FFFFFF" fill-opacity="0.92"/>
+  <circle cx="26" cy="24" r="2.4" fill="#125344"/>
+  <text x="62" y="27" font-family="'Plus Jakarta Sans', 'Manrope', system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.02em" fill="#FFFFFF">Aarogya <tspan fill="#9EE7D8">Medicos</tspan></text>
+  <text x="63" y="43" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" letter-spacing="0.06em" fill="#C9E2DC">AYODHYA, UTTAR PRADESH</text>
+</svg>

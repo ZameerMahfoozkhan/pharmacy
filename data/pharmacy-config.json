@@ -1,0 +1,171 @@
+{
+  "demoMode": true,
+  "hospitalPharmacyMode": false,
+  "pharmacy": {
+    "name": "Aarogya Medicos",
+    "legalName": "Aarogya Medicos (Illustrative Demonstration Entity)",
+    "legalNameHi": "आरोग्य मेडिकोज़ (उदाहरणात्मक डेमो प्रतिष्ठान)",
+    "tagline": "Your Trusted Neighbourhood Pharmacy",
+    "taglineHi": "आपकी विश्वसनीय पड़ोस की फार्मेसी",
+    "businessType": "Retail Medical Store & Pharmacy",
+    "businessTypeHi": "खुदरा मेडिकल स्टोर एवं फार्मेसी",
+    "establishedYear": null,
+    "experienceNote": "",
+    "experienceNoteHi": "",
+    "introduction": "Aarogya Medicos is committed to providing quality medicines, professional pharmacy services and transparent access to essential pharmacy information for our community.",
+    "introductionHi": "आरोग्य मेडिकोज़ हमारे समुदाय को गुणवत्तापूर्ण दवाइयाँ, पेशेवर फार्मेसी सेवाएं और आवश्यक फार्मेसी जानकारी तक पारदर्शी पहुँच प्रदान करने के लिए प्रतिबद्ध है।",
+    "aboutParagraphs": [
+      "Aarogya Medicos operates as a neighbourhood retail pharmacy focused on responsible dispensing practices, clear pharmacy disclosures, and accessible medicine availability information for residents and families.",
+      "Customers can browse our published medicine list before visiting, verify our retail drug licence and registered pharmacist credentials online, and connect directly with the store counter for medicine availability enquiries."
+    ],
+    "aboutParagraphsHi": [
+      "आरोग्य मेडिकोज़ एक पड़ोस की खुदरा फार्मेसी के रूप में संचालित है, जो जिम्मेदार दवा वितरण, स्पष्ट फार्मेसी जानकारी और परिवारों के लिए दवा उपलब्धता की सहज जानकारी पर केंद्रित है।",
+      "ग्राहक दुकान पर आने से पहले हमारी प्रकाशित दवा सूची देख सकते हैं, खुदरा ड्रग लाइसेंस और पंजीकृत फार्मासिस्ट विवरण ऑनलाइन जांच सकते हैं, और दवा उपलब्धता की पूछताछ के लिए स्टोर काउंटर से सीधे संपर्क कर सकते हैं।"
+    ]
+  },
+  "branding": {
+    "logoPath": "assets/images/logo.svg",
+    "logoDarkPath": "assets/images/logo-dark.svg",
+    "mobileLogoPath": "assets/images/logo-mobile.svg",
+    "faviconSvgPath": "assets/icons/favicon.svg",
+    "faviconPngPath": "assets/icons/favicon-32x32.png",
+    "appleTouchIconPath": "assets/icons/apple-touch-icon.png",
+    "ogImagePath": "assets/images/og-share.png",
+    "colors": {
+      "primary": "#087F70",
+      "primaryDark": "#125344",
+      "secondary": "#159D8B",
+      "mintBg": "#EAF7F3",
+      "mainBg": "#FFFFFF",
+      "secondaryBg": "#F6F9F8",
+      "textPrimary": "#152D38",
+      "textSecondary": "#60736E",
+      "border": "#DFE8E4"
+    }
+  },
+  "location": {
+    "address": "Sample Premises, Demo Market Road, Ayodhya (Illustrative Address)",
+    "addressHi": "नमूना परिसर, डेमो मार्केट रोड, अयोध्या (उदाहरणात्मक पता)",
+    "city": "Ayodhya",
+    "cityHi": "अयोध्या",
+    "state": "Uttar Pradesh",
+    "stateHi": "उत्तर प्रदेश",
+    "pinCode": "224001",
+    "country": "India",
+    "googleMapsUrl": "",
+    "googleMapsEmbedUrl": ""
+  },
+  "contact": {
+    "phone": "",
+    "phoneDisplay": "",
+    "whatsapp": "",
+    "whatsappDisplay": "",
+    "whatsappPrefill": "Hello, I would like to enquire about medicine availability.",
+    "email": "",
+    "hours": "9:00 AM – 10:00 PM (Sample Timings)",
+    "hoursHi": "सुबह 9:00 – रात 10:00 बजे (नमूना समय)",
+    "hoursStructured": "",
+    "demoSample": {
+      "phoneDisplay": "+91 00000 00000 (Sample Only — Not Active)",
+      "whatsappDisplay": "+91 00000 00000 (Sample Only — Not Active)",
+      "emailDisplay": "demo@example-pharmacy.invalid (Sample Only)"
+    }
+  },
+  "website": {
+    "canonicalUrl": "",
+    "qrTargetUrl": "",
+    "useCurrentUrlForQr": true
+  },
+  "licences": {
+    "holderName": "Shri Rajesh Kumar (Sample Proprietor Name)",
+    "holderNameHi": "श्री राजेश कुमार (नमूना प्रोप्राइटर नाम)",
+    "documentPreview": {
+      "available": false,
+      "url": "",
+      "title": "Sample Retail Drug Licence Summary",
+      "note": "In production deployments, a verified public licence scan (PDF or image) can be linked here when published by the pharmacy."
+    },
+    "records": [
+      {
+        "form": "Form 20 (Retail Drug Licence)",
+        "formHi": "फॉर्म 20 (खुदरा ड्रग लाइसेंस)",
+        "licenceNumber": "SAMPLE-UP-AYO-20-0000 (Demo)",
+        "licenceType": "Retail Sale of Drugs other than Schedule C, C(1) & X",
+        "licenceTypeHi": "शेड्यूल C, C(1) और X के अतिरिक्त दवाओं की खुदरा बिक्री",
+        "issuingAuthority": "Licensing Authority, FSDA Uttar Pradesh (Sample Placeholder)",
+        "issuingAuthorityHi": "लाइसेंसिंग प्राधिकरण, FSDA उत्तर प्रदेश (नमूना)",
+        "issueDate": "Sample Issue Date (Illustrative)",
+        "validity": "Illustrative Demo Entry — Replace with Verified Certificate",
+        "validityHi": "उदाहरणात्मक डेमो प्रविष्टि — सत्यापित प्रमाणपत्र से बदलें"
+      },
+      {
+        "form": "Form 21 (Retail Drug Licence)",
+        "formHi": "फॉर्म 21 (खुदरा ड्रग लाइसेंस)",
+        "licenceNumber": "SAMPLE-UP-AYO-21-0000 (Demo)",
+        "licenceType": "Retail Sale of Drugs specified in Schedule C & C(1)",
+        "licenceTypeHi": "शेड्यूल C और C(1) में निर्दिष्ट दवाओं की खुदरा बिक्री",
+        "issuingAuthority": "Licensing Authority, FSDA Uttar Pradesh (Sample Placeholder)",
+        "issuingAuthorityHi": "लाइसेंसिंग प्राधिकरण, FSDA उत्तर प्रदेश (नमूना)",
+        "issueDate": "Sample Issue Date (Illustrative)",
+        "validity": "Illustrative Demo Entry — Replace with Verified Certificate",
+        "validityHi": "उदाहरणात्मक डेमो प्रविष्टि — सत्यापित प्रमाणपत्र से बदलें"
+      }
+    ]
+  },
+  "pharmacists": [
+    {
+      "name": "Ankit Sharma (Illustrative Demo Profile)",
+      "nameHi": "अंकित शर्मा (उदाहरणात्मक डेमो प्रोफाइल)",
+      "qualification": "D.Pharm / B.Pharm (Sample Qualification)",
+      "qualificationHi": "डी.फार्मा / बी.फार्मा (नमूना योग्यता)",
+      "registrationNumber": "SAMPLE-UPPC-REG-0000",
+      "registrationAuthority": "Uttar Pradesh Pharmacy Council (Sample Placeholder)",
+      "registrationAuthorityHi": "उत्तर प्रदेश फार्मेसी काउंसिल (नमूना)",
+      "role": "Registered Pharmacist-in-Charge",
+      "roleHi": "प्रभारी पंजीकृत फार्मासिस्ट",
+      "experience": "",
+      "experienceHi": "",
+      "availability": "9:00 AM – 10:00 PM (Sample Timings)",
+      "availabilityHi": "सुबह 9:00 – रात 10:00 बजे (नमूना समय)",
+      "photo": "assets/images/pharmacist-demo.webp",
+      "photoFallback": "assets/images/pharmacist-demo.jpg",
+      "photoAlt": "Illustrative sample photograph representing a registered pharmacist in a retail pharmacy",
+      "isIllustrativePhoto": true,
+      "bio": "Oversees prescription verification, responsible medicine dispensing, temperature-controlled storage standards, and customer guidance on published stock availability.",
+      "bioHi": "प्रिस्क्रिप्शन जांच, जिम्मेदार दवा वितरण, उचित भंडारण मानकों और प्रकाशित स्टॉक उपलब्धता पर ग्राहकों को मार्गदर्शन देने की देखरेख करते हैं।"
+    }
+  ],
+  "images": {
+    "hero": "assets/images/hero-pharmacy.webp",
+    "heroSmall": "assets/images/hero-pharmacy-sm.webp",
+    "heroAlt": "Interior of a clean, well-organized Indian neighbourhood medical store with neatly arranged medicine shelves",
+    "about": "assets/images/about-pharmacy.webp",
+    "aboutSmall": "assets/images/about-pharmacy-sm.webp",
+    "aboutAlt": "Organized retail pharmacy consultation counter and healthcare product display"
+  },
+  "inventory": {
+    "source": "local",
+    "localJsonPath": "data/medicines.json",
+    "googleSheetsCsvUrl": "",
+    "lastConfirmedUpdate": "2026-12-10",
+    "nextReviewDate": "2026-12-17",
+    "staleAfterDays": 7,
+    "homepagePageSize": 8,
+    "fullPageSize": 20
+  },
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "x": ""
+  },
+  "seo": {
+    "enableIndexing": false,
+    "homeTitleTemplate": "{name} – Medical Store & Pharmacy in {city}",
+    "homeDescriptionTemplate": "Find published medicine availability, drug licence details, registered pharmacist information and contact details for {name} in {city}, {state}."
+  },
+  "developer": {
+    "name": "Zamify",
+    "url": "https://zamify.online",
+    "tagline": "Affordable Static Websites for Independent Indian Pharmacies"
+  }
+}
